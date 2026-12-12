@@ -36,7 +36,11 @@ My Stocks Portfolio
 Stock Events
 Tabbit,   AI browser
 Via Browser
-
+Simply Wall St  (Google acct)
+baidu
+上海交通卡
+58同城
+小独
 
 
 
