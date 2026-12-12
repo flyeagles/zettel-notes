@@ -41,9 +41,19 @@ baidu
 上海交通卡
 58同城
 小独
+白描    OCR
+Ted (hotmail)
+翼支付
+携程旅行 （189号码，数据空）
+marcus
+
+
+
 
 
 no local data, no risk and can stay
+lingoclip
+Google arts and culture
 
 
 
