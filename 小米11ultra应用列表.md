@@ -55,6 +55,7 @@ AnkiDroid
 Ceno browser
 DuckDuckGo
 QQ浏览器
+快牙   数据传输
 
 
 
