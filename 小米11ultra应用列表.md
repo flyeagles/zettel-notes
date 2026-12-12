@@ -29,6 +29,15 @@ notein一笔记
 simple text editor
 汽车之家（189号码登录）
 安居客
+Kimi  AI
+智谱清言，  AI
+JStock
+My Stocks Portfolio
+Stock Events
+Tabbit,   AI browser
+Via Browser
+
+
 
 
 
