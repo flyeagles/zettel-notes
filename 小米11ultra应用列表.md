@@ -56,6 +56,7 @@ Ceno browser
 DuckDuckGo
 QQ浏览器
 快牙   数据传输
+syncthing (download/sync-xiu, yoga/virgo cluster / xiaomi9) (syncthing-office, hpad/virgo cluster/ solar/xiaomi9)
 
 
 
