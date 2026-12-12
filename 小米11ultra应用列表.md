@@ -21,4 +21,15 @@ Bing
 Obsidian
 豆瓣
 19楼（wenxuecity）(手机绑定在已经停了的177上，需要解绑。
+4K video downloader
+视频下载器
+京东
+nextcloud 笔记（内部云）
+notein一笔记
+simple text editor
+汽车之家（189号码登录）
+安居客
+
+
+
 
