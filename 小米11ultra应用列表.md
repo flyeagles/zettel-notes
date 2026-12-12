@@ -46,6 +46,8 @@ Ted (hotmail)
 翼支付
 携程旅行 （189号码，数据空）
 marcus
+Jellyfin
+PomoDoneApp (hotmail)
 
 
 
