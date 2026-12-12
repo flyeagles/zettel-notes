@@ -48,6 +48,14 @@ Ted (hotmail)
 marcus
 Jellyfin
 PomoDoneApp (hotmail)
+AnkiDroid
+新华辞书
+铁路12306 （flyeagles123, 儿票）
+奥维互动地图
+Ceno browser
+DuckDuckGo
+
+
 
 
 
