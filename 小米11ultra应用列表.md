@@ -61,6 +61,10 @@ syncthing (download/sync-xiu, yoga/virgo cluster / xiaomi9) (syncthing-office, h
 腾讯应用宝
 LocalSend 
 PayPal
+Shareworks, need reinstall to show all stock options history.
+Epson Printer Finder, 三林办公室
+Epson iPrint
+手机无线打印机
 
 
 
