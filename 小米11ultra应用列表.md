@@ -67,6 +67,10 @@ Epson iPrint
 手机无线打印机
 Edge browser, 25-02-13之前用来下载了一些书和很多音乐唱片。同步完毕。
 Windows App
+途强智能
+萤石云视频
+Microsoft Lens (retired from iOS and Android devices starting January 9, 2026, and will no longer be supported after February 9. You can continue to scan documents in the app until March 9, 2026. After that, you will not be able to create new scans, but you will still be able to access your previous scans if the app remains installed on your device.)
+
 
 
 
