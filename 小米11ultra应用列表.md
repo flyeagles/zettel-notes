@@ -66,6 +66,7 @@ Epson Printer Finder, 三林办公室
 Epson iPrint
 手机无线打印机
 Edge browser, 25-02-13之前用来下载了一些书和很多音乐唱片。同步完毕。
+Windows App
 
 
 
@@ -76,6 +77,7 @@ Edge browser, 25-02-13之前用来下载了一些书和很多音乐唱片。同�
 no local data, no risk and can stay
 lingoclip
 Google arts and culture
+F-Droid
 
 
 
