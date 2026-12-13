@@ -71,6 +71,7 @@ Windows App
 萤石云视频
 Microsoft Lens (retired from iOS and Android devices starting January 9, 2026, and will no longer be supported after February 9. You can continue to scan documents in the app until March 9, 2026. After that, you will not be able to create new scans, but you will still be able to access your previous scans if the app remains installed on your device.)
 古文岛（189号码登记）
+畅片（189号码登记）
 
 
 
